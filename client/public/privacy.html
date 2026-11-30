@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy &amp; cookies - Sunny Sprint</title><style>body{font:16px/1.6 system-ui;max-width:700px;margin:2em auto;padding:0 1em;color:#172857}button{font:inherit;padding:.6em}</style></head>
+<body><h1>Privacy &amp; cookies</h1>
+<p>Sunny Sprint stores your best score, mute setting and ad choice in your browser's local storage. Clearing site data removes these settings. The current ad integration is a placeholder and does not load an ad SDK or set advertising cookies.</p>
+<p>If you submit a score, the name and score you choose are stored on our leaderboard server and displayed publicly. Do not enter personal information. The server may process your IP address to rate-limit requests. Scores are retained until the operator removes them.</p>
+<p>Ad partners may use cookies or similar technology if enabled in the future. Before enabling an ad SDK, the site operator must update this policy with the provider, purposes, retention and contact details, and implement any consent legally required in their region.</p>
+<p>You can change your ad choice below, or clear this site's data in your browser.</p>
+<button id="allow">Allow ads</button> <button id="deny">No ads</button> <span id="status" role="status"></span>
+<p><a href="/">Back to game</a></p>
+<script>document.getElementById('allow').onclick=()=>{localStorage.setItem('ads-consent','yes');document.getElementById('status').textContent='Choice saved.'};document.getElementById('deny').onclick=()=>{localStorage.setItem('ads-consent','no');document.getElementById('status').textContent='Choice saved.'}</script>
+</body></html>
