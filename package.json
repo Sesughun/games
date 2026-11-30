@@ -1,0 +1,15 @@
+{
+  "name": "games",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A mobile-first browser runner",
+  "scripts": {
+    "dev": "concurrently -k -n client,server \"npm --prefix client run dev\" \"npm --prefix server run dev\"",
+    "build": "npm --prefix client run build",
+    "test": "npm --prefix server test"
+  },
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^10.0.7"
+  }
+}
